@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="description" content="สหกรณ์การเกษตรหาดใหญ่ จำกัด — บริการเงินฝาก เงินกู้ ตลาดผลผลิต และสวัสดิการสมาชิก อัตราดอกเบี้ยปีบัญชี 2568 ต.ควนลัง อ.หาดใหญ่ จ.สงขลา">
+<meta name="description" content="สหกรณ์การเกษตรหาดใหญ่ จำกัด — บริการเงินฝาก เงินกู้ ตลาดผลผลิต และสวัสดิการสมาชิก อำเภอหาดใหญ่ จังหวัดสงขลา">
 <link rel="icon" href="assets/logo.png">
 <style>html{color-scheme:light}body{margin:0}img{max-width:100%}[hidden]{display:none!important}</style>
 </head><body>
@@ -118,11 +118,11 @@ button,input,select{font:inherit;color:inherit}
 .fsize button[aria-pressed="true"]{background:var(--gold-l);border-color:var(--gold-l);color:#2a1c05;font-weight:600}
 
 .mast{position:sticky;top:0;z-index:60;background:color-mix(in srgb,var(--sheet) 93%,transparent);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
-.mast .wrap{display:flex;align-items:center;gap:1.25rem;justify-content:space-between;padding-block:.65rem}
-.brand{display:flex;align-items:center;gap:.75rem;min-width:0}
-.brand img{width:2.9rem;height:2.9rem;flex:none}
-.brand .th{font-family:'Noto Serif Thai',serif;font-weight:700;font-size:1.0625rem;color:var(--navy-t);line-height:1.25;display:block}
-.brand .en{font-size:.625rem;letter-spacing:.11em;text-transform:uppercase;color:var(--ink-3);font-weight:500}
+.mast .wrap{display:flex;align-items:center;gap:1.5rem;justify-content:space-between;padding-block:1rem}
+.brand{display:flex;align-items:center;gap:1rem;min-width:0}
+.brand img{width:4rem;height:4rem;flex:none}
+.brand .th{font-family:'Noto Serif Thai',serif;font-weight:700;font-size:1.35rem;color:var(--navy-t);line-height:1.25;display:block}
+.brand .en{font-size:.75rem;letter-spacing:.12em;text-transform:uppercase;color:var(--ink-3);font-weight:500}
 .btn{display:inline-flex;align-items:center;gap:.45rem;border-radius:3px;font-size:.8125rem;font-weight:600;padding:.6rem 1rem;border:1px solid transparent;cursor:pointer;transition:background .18s,color .18s,border-color .18s}
 .btn .ic{width:1.05rem;height:1.05rem}
 .btn-solid{background:var(--navy);color:var(--on-navy)}
@@ -133,8 +133,18 @@ button,input,select{font:inherit;color:inherit}
 .btn-line:hover{background:var(--paper-2);border-color:var(--navy)}
 .btn-lg{padding:.8rem 1.35rem;font-size:.875rem}
 .mast .head-cta{display:flex;gap:.5rem;flex:none}
+.mast .head-cta .btn{padding:.8rem 1.3rem;font-size:.9375rem}
+.mast .head-cta .btn .ic{width:1.2rem;height:1.2rem}
 .mast .head-cta .btn-line{display:none}
 @media (min-width:720px){.mast .head-cta .btn-line{display:inline-flex}}
+@media (max-width:560px){
+  .mast .wrap{gap:.75rem;padding-block:.7rem}
+  .brand{gap:.65rem}
+  .brand img{width:3.15rem;height:3.15rem}
+  .brand .th{font-size:1rem}
+  .brand .en{font-size:.56rem;letter-spacing:.08em}
+  .mast .head-cta .btn{padding:.65rem .85rem;font-size:.8125rem}
+}
 
 .navstrip{background:var(--sheet-2);border-bottom:1px solid var(--line)}
 .navstrip nav{display:flex;gap:.1rem;overflow-x:auto}
@@ -286,7 +296,7 @@ button,input,select{font:inherit;color:inherit}
 .svc a .ic{width:.9rem;height:.9rem;transition:transform .2s}
 .svc a:hover .ic{transform:translateX(3px)}
 .svc-photo{margin-top:2.5rem;position:relative;overflow:hidden}
-.svc-photo img{width:100%;height:clamp(11rem,22vw,15rem);object-fit:cover;object-position:center 55%}
+.svc-photo img{width:100%;height:auto;aspect-ratio:3/1;object-fit:cover;object-position:center}
 .svc-photo figcaption{position:absolute;inset:auto 0 0 0;padding:1.5rem 1.5rem 1.1rem;background:linear-gradient(0deg,rgba(12,23,70,.9),transparent);color:#fff;font-size:.8125rem;font-weight:500}
 
 /* ═══════════ FORMS & DOCUMENTS ═══════════ */
@@ -424,6 +434,7 @@ button,input,select{font:inherit;color:inherit}
 .pmini:hover img{transform:translateY(-2px);box-shadow:0 0 0 2px var(--sheet),0 0 0 3px var(--gold)}
 .pmini b{display:block;font-size:.75rem;font-weight:600;margin-top:.6rem;line-height:1.45}
 .pmini span{display:block;font-size:.6875rem;color:var(--ink-3)}
+.pcard .duties,.pmini .duties{display:block;margin-top:.3rem;font-size:.6875rem;line-height:1.5;color:var(--ink-3);font-weight:400}
 
 .gov{margin-top:2.5rem;display:grid;gap:1.5rem;grid-template-columns:1fr}
 @media (min-width:820px){.gov{grid-template-columns:repeat(4,1fr);gap:0}}
@@ -450,20 +461,26 @@ button,input,select{font:inherit;color:inherit}
 .feat div{padding-block:.9rem;border-top:1px solid var(--line)}
 .feat .ic{width:1.2rem;height:1.2rem;stroke:var(--gold-t)}
 .feat span{display:block;font-size:.8125rem;font-weight:500;margin-top:.45rem}
-.phone{background:var(--navy-d);border-radius:16px;padding:.85rem;box-shadow:var(--sh-3);max-width:19rem;margin-inline:auto}
-.phone .inner{background:var(--sheet);border-radius:10px;padding:.9rem}
-.phone .bar{display:flex;align-items:center;justify-content:space-between;padding-bottom:.6rem;border-bottom:1px solid var(--line)}
-.phone .bar b{display:flex;align-items:center;gap:.4rem;font-size:.8125rem;color:var(--navy-t)}
-.phone .dot{width:.45rem;height:.45rem;border-radius:50%;background:var(--leaf)}
-.phone .bal{margin-top:.8rem;text-align:center;padding:.85rem;background:var(--sheet-2);border:1px solid var(--line)}
-.phone .bal span{display:block;font-size:.6875rem;color:var(--ink-3)}
-.phone .bal b{display:block;font-family:'IBM Plex Mono',monospace;font-size:1.375rem;font-weight:600;color:var(--navy-t);margin-block:.15rem}
-.phone .bal i{font-style:normal;font-size:.6875rem;color:var(--leaf-t);font-weight:600}
-.phone .rows{margin-top:.6rem;display:flex;flex-direction:column}
-.phone .rows div{display:flex;justify-content:space-between;padding:.45rem .1rem;border-bottom:1px solid var(--line);font-size:.75rem;color:var(--ink-3)}
-.phone .rows b{font-family:'IBM Plex Mono',monospace;color:var(--ink);font-weight:600}
-.phone .st{margin-top:.6rem;text-align:center;font-size:.6875rem;color:var(--leaf-t);font-weight:600}
-.phone .dm{display:block;text-align:center;font-size:.5625rem;color:rgba(238,242,251,.45);margin-top:.6rem}
+.phone{position:relative;isolation:isolate;background:linear-gradient(145deg,#fff 0 8%,#e7eaf0 42%,#fff 78%);border:1px solid #c7ced9;border-radius:3.25rem;padding:2.5rem 1.05rem 2.2rem;box-shadow:0 2.5rem 4.5rem -2rem rgba(10,19,58,.42),inset 0 0 0 .35rem #f7f8fa;max-width:25rem;margin:1.5rem auto 2.5rem;transform:perspective(75rem) rotateY(-9deg) rotateZ(3deg);transition:transform .35s ease,box-shadow .35s ease}
+.phone:hover{transform:perspective(75rem) rotateY(-3deg) rotateZ(1deg) translateY(-.35rem);box-shadow:0 3rem 5rem -2rem rgba(10,19,58,.5),inset 0 0 0 .35rem #f7f8fa}
+.phone::before{content:"";position:absolute;z-index:-1;width:46%;height:38%;right:-24%;top:23%;border-radius:1rem;background:linear-gradient(145deg,#fff,#eef1f6);border:1px solid #d9dee7;box-shadow:0 1.5rem 2.5rem -.8rem rgba(10,19,58,.22);transform:rotate(13deg)}
+.phone::after{content:"";position:absolute;top:1.15rem;left:50%;width:4.6rem;height:.38rem;border-radius:999px;background:#aeb5c1;transform:translateX(-50%);box-shadow:0 0 0 1px rgba(0,0,0,.08)}
+.phone .inner{position:relative;z-index:1;background:var(--sheet);border:1px solid var(--line-2);border-radius:2.15rem;padding:1.45rem 1.35rem 1.55rem;box-shadow:inset 0 0 1.8rem rgba(21,40,122,.035)}
+.phone .bar{display:flex;align-items:center;justify-content:space-between;padding-bottom:1rem;border-bottom:2px solid var(--line)}
+.phone .bar b{display:flex;align-items:center;gap:.6rem;font-size:1.125rem;color:var(--navy-t)}
+.phone .bar .ic{width:1.35rem!important;height:1.35rem!important}
+.phone .dot{width:.7rem;height:.7rem;border-radius:50%;background:var(--leaf);box-shadow:0 0 0 .25rem rgba(72,135,43,.1)}
+.phone .bal{margin-top:1.15rem;text-align:center;padding:1.35rem .9rem;background:var(--sheet-2);border:2px solid var(--line)}
+.phone .bal span{display:block;font-size:1rem;color:var(--ink-3)}
+.phone .bal b{display:block;font-family:'IBM Plex Mono',monospace;font-size:clamp(1.85rem,4.1vw,2.35rem);line-height:1.35;font-weight:600;color:var(--navy-t);margin-block:.35rem}
+.phone .bal i{font-style:normal;font-size:.9375rem;color:var(--leaf-t);font-weight:700}
+.phone .rows{margin-top:.9rem;display:flex;flex-direction:column}
+.phone .rows div{display:flex;justify-content:space-between;gap:1rem;padding:.8rem .15rem;border-bottom:2px solid var(--line);font-size:1rem;color:var(--ink-3)}
+.phone .rows b{font-family:'IBM Plex Mono',monospace;color:var(--ink);font-size:1.05rem;font-weight:600;white-space:nowrap}
+.phone .st{margin-top:1rem;text-align:center;font-size:.9375rem;color:var(--leaf-t);font-weight:700}
+.phone .dm{display:block;text-align:center;font-size:.75rem;color:var(--ink-3);margin-top:1rem}
+@media (max-width:899px){.phone{max-width:23rem;transform:rotateZ(1.5deg);margin-top:.5rem}.phone:hover{transform:rotateZ(.5deg) translateY(-.2rem)}.phone::before{right:-8%;opacity:.72}}
+@media (max-width:430px){.phone{max-width:calc(100% - 1rem);padding:2.25rem .75rem 1.8rem;border-radius:2.5rem;transform:none}.phone:hover{transform:translateY(-.2rem)}.phone::before{display:none}.phone .inner{padding:1.25rem 1rem;border-radius:1.8rem}.phone .rows div{font-size:.9375rem}.phone .rows b{font-size:.95rem}}
 
 /* ═══════════ CONTACT ═══════════ */
 .contact{background:var(--sheet-2);border-block:1px solid var(--line)}
@@ -586,6 +603,68 @@ footer ul a:hover{color:var(--gold-l)}
 .hero-figs div:hover b::after{width:3rem}
 
 .credit{margin-top:1rem;font-size:.6875rem;color:rgba(238,242,251,.38);line-height:1.7}
+/* ═══════════ ข้อมูลจริงจากสหกรณ์ ธ.ค. ๒๕๖๙ ═══════════ */
+.hist{padding-block:clamp(2.75rem,5vw,4.25rem)}
+.hist .wrap{display:grid;gap:2rem}
+.hist h2{font-size:clamp(1.5rem,3vw,2.125rem);margin-top:.7rem}
+.hist ol{list-style:none;margin:0;padding:0}
+.hist li{display:grid;grid-template-columns:5.5rem 1fr;gap:1.25rem;padding-block:1.1rem;border-top:1px solid var(--line);align-items:baseline}
+.hist li i{font-style:normal;font-family:'Noto Serif Thai',serif;font-size:1.625rem;font-weight:600;color:var(--gold-t);line-height:1.2}
+.hist li p{font-size:.9375rem;color:var(--ink-2);line-height:1.85;max-width:60ch}
+.hist li b{color:var(--ink);font-weight:600}
+.hist li.key{border-top:2px solid var(--navy)}
+.hist li.key i{font-size:2.125rem;color:var(--navy-t)}
+@media (min-width:900px){.hist .wrap{grid-template-columns:minmax(0,.6fr) minmax(0,1.4fr);gap:4rem}}
+.loan-all{grid-column:1/-1;font-size:.8125rem}
+.loan-all summary{cursor:pointer;color:var(--gold-l);font-weight:600;padding-block:.35rem}
+.loan-all .scr{overflow-x:auto;margin-top:.75rem}
+.loan-all table{border-collapse:collapse;width:100%;min-width:38rem;font-size:.75rem}
+.loan-all th,.loan-all td{padding:.5rem .6rem;text-align:right;border-bottom:1px solid rgba(255,255,255,.14)}
+.loan-all th{font-weight:600;color:rgba(238,242,251,.75)}
+.loan-all td{font-variant-numeric:tabular-nums}
+.loan-all td:nth-child(4){color:#fff;font-weight:600}
+.welf{background:var(--sheet-2);border-block:1px solid var(--line)}
+.welf-g{display:grid;gap:2.5rem}
+@media (min-width:920px){.welf-g{grid-template-columns:minmax(0,1.25fr) minmax(0,.75fr);gap:4rem;align-items:start}}
+.ben{padding-block:1.5rem;border-top:2px solid var(--navy)}
+.ben + .ben{margin-top:.75rem}
+.ben .amt2{font-family:'IBM Plex Mono',monospace;font-size:clamp(2.25rem,6vw,3.5rem);font-weight:600;letter-spacing:-.05em;line-height:1.1;color:var(--navy-t)}
+.ben .amt2 small{font-family:'IBM Plex Sans Thai',sans-serif;font-size:.9375rem;font-weight:500;letter-spacing:0;color:var(--ink-2);margin-left:.5rem}
+.ben h3{font-size:1.125rem;margin-top:.5rem}
+.ben ul,.fun ul,.fun ol{margin:.7rem 0 0;padding-left:1.15rem;font-size:.875rem;line-height:1.85;color:var(--ink-2)}
+.ben ul{list-style:disc}.fun ul{list-style:disc}.fun ol{list-style:decimal}
+.welf .more{font-size:.875rem;color:var(--ink-2);line-height:1.85;margin-top:1.25rem;border-left:2px solid var(--gold);padding-left:1rem}
+.fun{background:var(--sheet);border:1px solid var(--line-2);padding:1.5rem 1.5rem 1.6rem;box-shadow:var(--sh-2)}
+.fun h3{font-size:1.1875rem}
+.fun > p{font-size:.875rem;color:var(--ink-2);line-height:1.85;margin-top:.6rem}
+.fun h4{font-size:.875rem;margin-top:1.25rem}
+.fun dl{margin:.6rem 0 0;font-size:.875rem}
+.fun dl div{display:flex;justify-content:space-between;gap:1rem;padding-block:.4rem;border-top:1px dashed var(--line-2)}
+.fun dt{color:var(--ink-3)}
+.fun dd{margin:0;font-weight:600;text-align:right}
+.advisor{display:grid;grid-template-columns:minmax(0,1fr);margin:0 0 2.5rem;align-items:end;gap:0}
+.advisor img{width:100%;max-width:19rem;aspect-ratio:4/5;object-fit:cover;object-position:top}
+.advisor figcaption{padding:1.25rem 0 0}
+.advisor .role{font-size:.8125rem;font-weight:600;color:var(--gold-t)}
+.advisor h3{font-size:clamp(1.5rem,3.4vw,2.25rem);margin-top:.25rem}
+.advisor .duties{display:block;margin-top:.5rem;font-size:.875rem;color:var(--ink-2)}
+@media (min-width:640px){.advisor{grid-template-columns:19rem 1fr}.advisor figcaption{padding:0 0 1.5rem 2rem;border-bottom:2px solid var(--navy)}}
+.pcard.noimg{text-align:left;padding:.9rem 0 0;border-top:2px solid var(--navy)}
+.pcard.noimg .cap{margin-top:0}
+.pcard.noimg h3{font-size:1.125rem}
+.pmini.noimg{text-align:left}
+.pmini.noimg b{margin-top:0;font-size:.9375rem}
+.pmini.noimg span{font-size:.75rem}
+@media (min-width:900px){.rest:not(:has(img)){grid-template-columns:repeat(4,1fr)}}
+.fees .cap{flex-basis:100%}
+.t-lead p{color:rgba(238,242,251,.84)}
+@media (min-width:1000px){.t-e:last-child{grid-column:1/-1}}
+.queue{margin-top:2.25rem}
+.queue h3{font-size:.9375rem}
+.queue ul{list-style:none;margin:.5rem 0 0;padding:0}
+.queue li{display:grid;grid-template-columns:2.75rem 1fr;align-items:baseline;gap:.75rem;padding-block:.55rem;border-top:1px solid var(--line);font-size:.875rem;color:var(--ink-2)}
+.queue li i{font-style:normal;font-family:'Noto Serif Thai',serif;font-size:1.625rem;font-weight:700;color:var(--navy-t);line-height:1.2}
+.queue li b{color:var(--ink);font-weight:600}
 </style>
 
 <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false"><defs>
@@ -622,7 +701,7 @@ footer ul a:hover{color:var(--gold-l)}
 <!-- ══ UTILITY ══ -->
 <div class="util"><div class="wrap">
   <div class="util-l">
-    <span><svg class="ic"><use href="#i-phone"/></svg>โทร <b class="num">074-552249, 074-552250</b></span>
+    <span><svg class="ic"><use href="#i-phone"/></svg>โทร <b class="num">074-552249</b></span>
     <span><svg class="ic"><use href="#i-mail"/></svg><b>Hatyai.coop2512@gmail.com</b></span>
     <span><svg class="ic"><use href="#i-chat"/></svg>LINE <b class="num">@433tpgya</b></span>
   </div>
@@ -655,6 +734,7 @@ footer ul a:hover{color:var(--gold-l)}
     <a href="#about">เกี่ยวกับสหกรณ์</a>
     <a href="#rates">อัตราดอกเบี้ย</a>
     <a href="#services">บริการสหกรณ์</a>
+    <a href="#welfare">สวัสดิการ</a>
     <a href="#forms">เอกสารและแบบฟอร์ม</a>
     <a href="#news">ข่าวสารและกิจกรรม</a>
     <a href="#board">คณะกรรมการ</a>
@@ -664,9 +744,9 @@ footer ul a:hover{color:var(--gold-l)}
 </div></div>
 
 <div class="ticker"><div class="wrap">
-  <span class="tag">ประกาศ ๒๕๖๘</span>
-  <p id="tk">เปิดรับคำขอกู้สามัญรอบใหม่ ประจำปีบัญชี ๒๕๖๘ ยื่นเอกสารได้ที่สำนักงานใหญ่ ควนลัง หาดใหญ่</p>
-  <a href="#rates">อัตราดอกเบี้ยล่าสุด<svg class="ic" style="width:.9rem;height:.9rem"><use href="#i-arrow"/></svg></a>
+  <span class="tag">รับสมาชิกใหม่</span>
+  <p id="tk">เปิดรับสมัครสมาชิกใหม่ วันที่ ๑–๘ ของทุกเดือน ในวันและเวลาราชการ</p>
+  <a href="#forms">ดูเอกสารที่ต้องเตรียม<svg class="ic" style="width:.9rem;height:.9rem"><use href="#i-arrow"/></svg></a>
 </div></div>
 
 <main id="top">
@@ -678,7 +758,7 @@ footer ul a:hover{color:var(--gold-l)}
       <h1>เงินของสมาชิก<br><em>ทำงานเพื่อสมาชิก</em></h1>
       <p class="lede">สหกรณ์การเกษตรหาดใหญ่ จำกัด ดูแลเงินฝาก เงินกู้ ตลาดผลผลิต และสวัสดิการของเกษตรกรตำบลควนลังและพื้นที่ใกล้เคียง ต่อเนื่องมากว่าห้าสิบปี</p>
       <div class="hero-cta">
-        <a class="btn btn-solid btn-lg" href="#calc"><svg class="ic"><use href="#i-calc"/></svg>คำนวณค่างวดเงินกู้</a>
+        <a class="btn btn-solid btn-lg" href="#calc"><svg class="ic"><use href="#i-calc"/></svg>ดูตารางผ่อนชำระเงินกู้</a>
         <a class="btn btn-line btn-lg" href="#rates"><svg class="ic"><use href="#i-savings"/></svg>ดูอัตราดอกเบี้ย</a>
       </div>
       <div class="hero-figs">
@@ -700,8 +780,8 @@ footer ul a:hover{color:var(--gold-l)}
     <h2><svg class="ic"><use href="#i-doc"/></svg>สมัครสมาชิกใหม่ เตรียมเอกสาร</h2>
     <ol>
       <li><i>๑</i><span><b>บัตรประชาชน</b> และทะเบียนบ้าน ฉบับจริงพร้อมสำเนา</span></li>
-      <li><i>๒</i><span>หลักฐานการ<b>ประกอบอาชีพเกษตรกรรม</b>ในเขตพื้นที่ดำเนินงาน</span></li>
-      <li><i>๓</i><span>ค่าธรรมเนียมแรกเข้าและ<b>ถือหุ้นขั้นต่ำ</b>ตามข้อบังคับ</span></li>
+      <li><i>๒</i><span><b>โฉนดที่ดิน หรือ น.ส.๓ ก</b> และหนังสือรับรองจากประธานกลุ่ม</span></li>
+      <li><i>๓</i><span>ค่าธรรมเนียมแรกเข้า ๕๐ บาท <b>ค่าหุ้น ๕๐๐ บาท</b> และเงินฝากสัจจะ ๑๐๐ บาท</span></li>
     </ol>
     <a class="prep-link" href="#forms"><svg class="ic"><use href="#i-download"/></svg>ดาวน์โหลดใบสมัคร</a>
   </div>
@@ -717,7 +797,7 @@ footer ul a:hover{color:var(--gold-l)}
         <p>องค์กรมั่นคง ซื่อตรงโปร่งใส<br>พัฒนาก้าวไกล ใส่ใจสมาชิกและสังคม</p>
         <cite>วิสัยทัศน์ สหกรณ์การเกษตรหาดใหญ่ จำกัด</cite>
       </blockquote>
-      <p class="body">สหกรณ์จดทะเบียนเมื่อ พ.ศ. ๒๕๑๒ ตามพระราชบัญญัติสหกรณ์ ดำเนินธุรกิจสินเชื่อ เงินรับฝาก การจัดหาสินค้ามาจำหน่าย และการรวบรวมผลผลิตของสมาชิก อยู่ภายใต้การกำกับของกรมส่งเสริมสหกรณ์ และตรวจสอบบัญชีโดยกรมตรวจบัญชีสหกรณ์</p>
+      <p class="body">สหกรณ์การเกษตรหาดใหญ่ จำกัด ดำเนินธุรกิจสินเชื่อ เงินรับฝาก และจัดจำหน่ายสินค้าให้สมาชิก อยู่ภายใต้การกำกับของกรมส่งเสริมสหกรณ์</p>
     </div>
 
     <figure class="print" style="margin:0">
@@ -727,16 +807,33 @@ footer ul a:hover{color:var(--gold-l)}
   </div>
 </section>
 
+<!-- ══ HISTORY ══ -->
+<section class="hist" id="history">
+  <div class="wrap">
+    <div>
+      <span class="eyebrow">ประวัติสหกรณ์</span>
+      <h2>จากสมาชิก ๑๘๓ คน<br>ใน ๔ ตำบล</h2>
+    </div>
+    <ol>
+      <li><i>๒๕๐๙</i><p>กรมสหกรณ์พาณิชย์และธนกิจส่งเจ้าหน้าที่สำรวจความเป็นอยู่ของเกษตรกรในอำเภอหาดใหญ่ และคัดเลือกเกษตรกรจากตำบลบ้านพรุ คลองหอยโข่ง ทุ่งลาน และทุ่งใหญ่</p></li>
+      <li><i>๒๕๑๑</i><p>จดทะเบียนเมื่อ ๑๘ มิถุนายน ในชื่อ <b>“สหกรณ์หาดใหญ่จำกัดสินใช้”</b> และเริ่มดำเนินธุรกิจ ๓๑ ตุลาคม</p></li>
+      <li class="key"><i>๒๕๑๒</i><p>จดทะเบียนเป็นสหกรณ์ประเภทการธนกิจเมื่อ ๑๐ ตุลาคม และเปลี่ยนชื่อเป็น <b>“สหกรณ์การเกษตรหาดใหญ่ จำกัด”</b></p></li>
+      <li><i>๒๕๑๗</i><p>หลังเช่าอาคารเอกชนมาตลอด ๗ ปีแรก คณะกรรมการจัดซื้อที่ดินสร้างสำนักงานของตนเอง เลขที่ ๒ ถนนเพชรเกษม หน้าที่ว่าการอำเภอหาดใหญ่</p></li>
+      <li><i>๒๕๕๑</i><p>ก่อสร้างสำนักงานหลังใหม่ที่เลขที่ ๗๔๐ ถนนเพชรเกษม ตำบลควนลัง และเปิดอาคารเมื่อ <b>๒ สิงหาคม ๒๕๕๒</b></p></li>
+    </ol>
+  </div>
+</section>
+
 <!-- ══ RATES ══ -->
 <section class="sec rates" id="rates">
   <div class="wrap">
     <div class="sec-hd row">
       <div>
         <span class="eyebrow">ประกาศอัตราดอกเบี้ย</span>
-        <h2>อัตราดอกเบี้ยเงินกู้<br>และเงินฝาก ปีบัญชี ๒๕๖๘</h2>
+        <h2>อัตราดอกเบี้ยเงินกู้<br>และเงินฝากปัจจุบัน</h2>
         <p>อัตราตามประกาศของสหกรณ์ ใช้กับสมาชิกทุกราย หากมีการเปลี่ยนแปลงจะประกาศล่วงหน้าทั้งที่หน้านี้และที่สำนักงาน</p>
       </div>
-      <a class="btn btn-line" href="#calc"><svg class="ic"><use href="#i-calc"/></svg>ลองคำนวณค่างวด</a>
+      <a class="btn btn-line" href="#calc"><svg class="ic"><use href="#i-calc"/></svg>ดูตารางผ่อนชำระ</a>
     </div>
 
     <div class="notice-frame">
@@ -753,13 +850,13 @@ footer ul a:hover{color:var(--gold-l)}
             <div class="rrow"><span class="t">๒</span><span class="nm">เงินกู้ระยะปานกลาง</span><span class="amt">6.00 %<em>ต่อปี</em></span><span class="ds">จัดหาเครื่องจักรและอุปกรณ์การเกษตร</span></div>
             <div class="rrow"><span class="t">๓</span><span class="nm">เงินกู้ระยะยาว</span><span class="amt">6.00 %<em>ต่อปี</em></span><span class="ds">พัฒนาที่ดินและโครงสร้างพื้นฐานทางการเกษตร</span></div>
             <div class="rrow hi"><span class="t">๔</span><span class="nm">เงินกู้พิเศษ<span class="pill">อัตราต่ำสุด</span></span><span class="amt">4.00 %<em>ต่อปี</em></span><span class="ds">ใช้เงินฝากของตนเองค้ำประกัน พิจารณาอนุมัติเร็ว</span></div>
-            <div class="rate-ft"><span>วงเงินกู้เป็นไปตามระเบียบและหลักประกันของสมาชิก</span><a href="#calc">คำนวณค่างวด<svg class="ic" style="width:.9rem;height:.9rem"><use href="#i-arrow"/></svg></a></div>
+            <div class="rate-ft"><span>วงเงินกู้เป็นไปตามระเบียบและหลักประกันของสมาชิก</span><a href="#calc">ดูตารางผ่อนชำระ<svg class="ic" style="width:.9rem;height:.9rem"><use href="#i-arrow"/></svg></a></div>
           </div>
           <div class="rate-col">
             <div class="rate-hd"><svg class="ic"><use href="#i-savings"/></svg><h4>เงินรับฝาก</h4><span>๓ ประเภท</span></div>
-            <div class="rrow"><span class="t">๑</span><span class="nm">เงินฝากสัจจะออมทรัพย์</span><span class="amt">2.00 %<em>ต่อปี</em></span><span class="ds">ฝากประจำทุกเดือนตามที่ตกลงไว้ สร้างวินัยการออม</span></div>
-            <div class="rrow"><span class="t">๒</span><span class="nm">เงินฝากออมทรัพย์</span><span class="amt">2.00 %<em>ต่อปี</em></span><span class="ds">ฝาก–ถอนได้ทุกวันทำการ ไม่กำหนดยอดขั้นต่ำต่อครั้ง</span></div>
-            <div class="rrow hi"><span class="t">๓</span><span class="nm">เงินฝากออมทรัพย์พิเศษ<span class="pill">อัตราสูงสุด</span></span><span class="amt">2.50 %<em>ต่อปี</em></span><span class="ds">ผลตอบแทนสูงกว่าออมทรัพย์ทั่วไป เหมาะกับเงินเย็น</span></div>
+            <div class="rrow"><span class="t">๑</span><span class="nm">เงินฝากสัจจะออมทรัพย์</span><span class="amt">2.00 %<em>ต่อปี</em></span><span class="ds">เปิดบัญชีขั้นต่ำ 100 บาท จ่ายดอกเบี้ย 30 มิถุนายนของทุกปี</span></div>
+            <div class="rrow"><span class="t">๒</span><span class="nm">เงินฝากออมทรัพย์</span><span class="amt">2.00 %<em>ต่อปี</em></span><span class="ds">เปิดบัญชีขั้นต่ำ 500 บาท จ่ายดอกเบี้ย 30 มิถุนายนของทุกปี</span></div>
+            <div class="rrow hi"><span class="t">๓</span><span class="nm">เงินฝากออมทรัพย์พิเศษ<span class="pill">อัตราสูงสุด</span></span><span class="amt">2.50 %<em>ต่อปี</em></span><span class="ds">เปิดบัญชีขั้นต่ำ 1,000 บาท จ่ายดอกเบี้ยปีละ 2 ครั้ง 30 มิถุนายน และ 31 ธันวาคม</span></div>
             <div class="rate-ft"><span>ดอกเบี้ยเงินฝากสหกรณ์ได้รับยกเว้นภาษี</span><a href="#contact">เปิดบัญชีที่สำนักงาน<svg class="ic" style="width:.9rem;height:.9rem"><use href="#i-arrow"/></svg></a></div>
           </div>
         </div>
@@ -784,42 +881,30 @@ footer ul a:hover{color:var(--gold-l)}
   <div class="wrap">
     <div>
       <span class="eyebrow">เครื่องมือสำหรับสมาชิก</span>
-      <h2>ประมาณการค่างวดก่อนยื่นกู้</h2>
-      <p class="l">กรอกวงเงินและระยะเวลาที่ต้องการ ระบบคำนวณยอดผ่อนต่อเดือนแบบลดต้นลดดอก เพื่อให้วางแผนการเงินได้ล่วงหน้า</p>
-      <p class="note"><svg class="ic"><use href="#i-info"/></svg>ตัวเลขนี้เป็นการประมาณการเบื้องต้น ยอดจริงขึ้นอยู่กับประเภทสัญญา หลักประกัน และการอนุมัติของคณะกรรมการ</p>
+      <h2>กู้เท่านี้ ผ่อนเดือนละเท่าไร</h2>
+      <p class="l">เลือกวงเงิน แล้วดูยอดชำระรายเดือนตามตารางของสหกรณ์ อัตราดอกเบี้ย 6% ต่อปี</p>
+      <p class="note"><svg class="ic"><use href="#i-info"/></svg>ยอดชำระเดือนละเป็นยอดปัดเศษตามตาราง เงื่อนไขจริงขึ้นอยู่กับประเภทสัญญา หลักประกัน และการอนุมัติของคณะกรรมการ</p>
     </div>
     <div class="fields">
-      <div class="field">
-        <label for="c-amt">วงเงินกู้ (บาท)</label>
-        <input id="c-amt" type="number" value="300000" min="10000" max="5000000" step="10000" inputmode="numeric">
-        <span class="h">10,000 – 5,000,000 บาท</span>
-      </div>
-      <div class="field">
-        <label for="c-term">ระยะเวลาผ่อนชำระ</label>
-        <select id="c-term">
-          <option value="12">12 เดือน (1 ปี)</option>
-          <option value="24">24 เดือน (2 ปี)</option>
-          <option value="36">36 เดือน (3 ปี)</option>
-          <option value="60" selected>60 เดือน (5 ปี)</option>
-          <option value="84">84 เดือน (7 ปี)</option>
-          <option value="120">120 เดือน (10 ปี)</option>
-        </select>
-        <span class="h">เลือกได้สูงสุด 10 ปี</span>
-      </div>
       <div class="field wide">
-        <label for="c-rate">ประเภทสัญญา</label>
-        <select id="c-rate">
-          <option value="6">เงินกู้ระยะสั้น / ปานกลาง / ยาว — 6.00% ต่อปี</option>
-          <option value="4">เงินกู้พิเศษ ใช้เงินฝากค้ำประกัน — 4.00% ต่อปี</option>
-        </select>
+        <label for="c-amt">วงเงินกู้</label>
+        <select id="c-amt"><option value="0">100,000 บาท</option><option value="1">200,000 บาท</option><option value="2" selected>300,000 บาท</option><option value="3">400,000 บาท</option><option value="4">500,000 บาท</option><option value="5">600,000 บาท</option><option value="6">700,000 บาท</option><option value="7">800,000 บาท</option><option value="8">900,000 บาท</option><option value="9">1,000,000 บาท</option><option value="10">1,100,000 บาท</option><option value="11">1,200,000 บาท</option><option value="12">1,300,000 บาท</option><option value="13">1,400,000 บาท</option><option value="14">1,500,000 บาท</option></select>
       </div>
-      <div class="rslt">
-        <div class="big"><span>ผ่อนชำระประมาณเดือนละ</span><b id="r-m">5,800 <i>บาท</i></b></div>
+      <div class="rslt" aria-live="polite">
+        <div class="big"><span>ยอดชำระเดือนละ</span><b id="r-m">5,700 <i>บาท</i></b></div>
         <div class="mini">
-          <div><span>ดอกเบี้ยรวม</span><b id="r-i">47,990</b></div>
-          <div><span>ยอดชำระทั้งสิ้น</span><b id="r-t">347,990</b></div>
+          <div><span>ระยะเวลา</span><b id="r-y">6 ปี</b></div>
+          <div><span>เงินต้นต่อเดือน</span><b id="r-p">4,167</b></div>
+          <div><span>ดอกเบี้ยต่อเดือน</span><b id="r-i">1,529</b></div>
         </div>
       </div>
+      <details class="loan-all">
+        <summary>ดูตารางครบทุกวงเงิน</summary>
+        <div class="scr"><table>
+          <thead><tr><th>วงเงินกู้</th><th>เงินต้น/เดือน</th><th>ดอกเบี้ย/เดือน</th><th>ชำระเดือนละ</th><th>ปี</th><th>ต้นเงินต่อปี</th></tr></thead>
+          <tbody><tr><td>100,000</td><td>2,083</td><td>510</td><td>2,600</td><td>4</td><td>25,000</td></tr><tr><td>200,000</td><td>3,333</td><td>1,019</td><td>4,400</td><td>5</td><td>40,000</td></tr><tr><td>300,000</td><td>4,167</td><td>1,529</td><td>5,700</td><td>6</td><td>50,000</td></tr><tr><td>400,000</td><td>4,167</td><td>2,038</td><td>6,300</td><td>8</td><td>50,000</td></tr><tr><td>500,000</td><td>4,167</td><td>2,548</td><td>6,800</td><td>10</td><td>50,000</td></tr><tr><td>600,000</td><td>4,167</td><td>3,058</td><td>7,300</td><td>12</td><td>50,000</td></tr><tr><td>700,000</td><td>4,167</td><td>3,567</td><td>7,800</td><td>14</td><td>50,000</td></tr><tr><td>800,000</td><td>4,167</td><td>4,077</td><td>8,300</td><td>15</td><td>50,000 (5 ปีแรก) / 55,000 (10 ปีหลัง)</td></tr><tr><td>900,000</td><td>5,000</td><td>4,586</td><td>9,600</td><td>15</td><td>60,000</td></tr><tr><td>1,000,000</td><td>5,833</td><td>5,096</td><td>11,000</td><td>15</td><td>65,000 (10 ปีแรก) / 70,000 (5 ปีหลัง)</td></tr><tr><td>1,100,000</td><td>5,833</td><td>5,605</td><td>11,500</td><td>15</td><td>70,000 (10 ปีแรก) / 80,000 (5 ปีหลัง)</td></tr><tr><td>1,200,000</td><td>6,667</td><td>6,115</td><td>12,800</td><td>15</td><td>80,000</td></tr><tr><td>1,300,000</td><td>7,083</td><td>6,625</td><td>13,800</td><td>15</td><td>85,000 (10 ปีแรก) / 90,000 (5 ปีหลัง)</td></tr><tr><td>1,400,000</td><td>7,500</td><td>7,134</td><td>14,700</td><td>15</td><td>90,000 (10 ปีแรก) / 100,000 (5 ปีหลัง)</td></tr><tr><td>1,500,000</td><td>8,333</td><td>7,644</td><td>16,000</td><td>15</td><td>100,000</td></tr></tbody>
+        </table></div>
+      </details>
     </div>
   </div>
 </section>
@@ -837,32 +922,32 @@ footer ul a:hover{color:var(--gold-l)}
       <div class="svc">
         <span class="n" aria-hidden="true">๑</span>
         <h3><svg class="ic"><use href="#i-savings"/></svg>บริการเงินฝาก</h3>
-        <p>ออมทรัพย์ สัจจะออมทรัพย์ และออมทรัพย์พิเศษ ดอกเบี้ยสูงสุด 2.50% ต่อปี ได้รับยกเว้นภาษี ฝาก–ถอนได้ทุกวันทำการที่สำนักงาน</p>
+        <p>ออมทรัพย์ สัจจะออมทรัพย์ และออมทรัพย์พิเศษ ดอกเบี้ยสูงสุด 2.50% ต่อปี เริ่มเปิดบัญชีได้ตั้งแต่ 100 บาท</p>
         <a href="#rates">ดูอัตราและประเภทบัญชี<svg class="ic"><use href="#i-arrow"/></svg></a>
       </div>
       <div class="svc">
         <span class="n" aria-hidden="true">๒</span>
         <h3><svg class="ic"><use href="#i-loan"/></svg>บริการเงินกู้</h3>
         <p>เงินกู้ระยะสั้น ปานกลาง และระยะยาวเพื่อการเกษตร พร้อมเงินกู้พิเศษที่ใช้เงินฝากของตนเองค้ำประกัน อัตรา 4.00% ต่อปี</p>
-        <a href="#calc">คำนวณค่างวด<svg class="ic"><use href="#i-arrow"/></svg></a>
+        <a href="#calc">ดูตารางผ่อนชำระ<svg class="ic"><use href="#i-arrow"/></svg></a>
       </div>
       <div class="svc">
         <span class="n" aria-hidden="true">๓</span>
         <h3><svg class="ic"><use href="#i-store"/></svg>บริการตลาด</h3>
-        <p>รวบรวมและหาช่องทางจำหน่ายผลผลิตของสมาชิก พร้อมจัดหาปุ๋ย พันธุ์พืช และปัจจัยการผลิตคุณภาพในราคายุติธรรม</p>
-        <a href="#contact">สอบถามราคาปัจจัยการผลิต<svg class="ic"><use href="#i-arrow"/></svg></a>
+        <p>จำหน่ายข้าวสาร ปุ๋ย และสินค้าของสหกรณ์แก่สมาชิกและลูกค้าทั้งในและนอกพื้นที่ พร้อมให้คำปรึกษาและรับฟังข้อเสนอแนะเรื่องสินค้า</p>
+        <a href="#contact">สอบถามสินค้า<svg class="ic"><use href="#i-arrow"/></svg></a>
       </div>
       <div class="svc">
         <span class="n" aria-hidden="true">๔</span>
         <h3><svg class="ic"><use href="#i-welfare"/></svg>สวัสดิการสมาชิก</h3>
-        <p>เงินช่วยเหลือกรณีเจ็บป่วยและประสบภัย ทุนการศึกษาบุตรสมาชิก และสวัสดิการสมาชิกอาวุโส ตามระเบียบที่ที่ประชุมใหญ่กำหนด</p>
-        <a href="#contact">ตรวจสอบสิทธิ์<svg class="ic"><use href="#i-arrow"/></svg></a>
+        <p>ชดเชยค่ารักษาพยาบาล 2,000 บาทต่อปี และสงเคราะห์ศพรายละ 5,000 บาท สำหรับสมาชิกและคู่สมรส</p>
+        <a href="#welfare">ดูเงื่อนไขและหลักฐาน<svg class="ic"><use href="#i-arrow"/></svg></a>
       </div>
       <div class="svc">
         <span class="n" aria-hidden="true">๕</span>
         <h3><svg class="ic"><use href="#i-care"/></svg>สมาคมฌาปนกิจสงเคราะห์</h3>
         <p>หลักประกันให้ครอบครัวสมาชิก มอบเงินสงเคราะห์ช่วยจัดการศพและช่วยเหลือทายาท ดำเนินการโดยสมาคมในความดูแลของสหกรณ์</p>
-        <a href="#contact">เงื่อนไขการสมัคร<svg class="ic"><use href="#i-arrow"/></svg></a>
+        <a href="#funeral">เงื่อนไขการสมัคร<svg class="ic"><use href="#i-arrow"/></svg></a>
       </div>
       <div class="svc">
         <span class="n" aria-hidden="true">๖</span>
@@ -873,9 +958,71 @@ footer ul a:hover{color:var(--gold-l)}
     </div>
 
     <figure class="svc-photo" style="margin-inline:0">
-      <img src="assets/farmer.jpg" alt="สมาชิกและเจ้าหน้าที่ร่วมเวทีโครงการส่งเสริมและพัฒนาสถาบันเกษตรกร" width="760" height="507">
-      <figcaption>โครงการส่งเสริมและพัฒนาสถาบันเกษตรกร ร่วมกับสำนักงานสหกรณ์จังหวัดสงขลา</figcaption>
+      <img src="assets/cooperative-services-banner.webp" alt="บริการสหกรณ์ด้านสมาชิก เงินฝาก สินเชื่อ ผลผลิตการเกษตร และบริการดิจิทัล" width="2172" height="724">
+      <figcaption>ครบทุกบริการสหกรณ์ เชื่อมโยงเกษตรกร เงินฝาก สินเชื่อ ผลผลิต และข่าวสารไว้ในที่เดียว</figcaption>
     </figure>
+  </div>
+</section>
+
+<!-- ══ WELFARE ══ -->
+<section class="sec welf" id="welfare">
+  <div class="wrap">
+    <div class="sec-hd">
+      <span class="eyebrow">สวัสดิการสมาชิก</span>
+      <h2>ดูแลสมาชิกและคู่สมรส</h2>
+    </div>
+    <div class="welf-g">
+      <div>
+        <div class="ben">
+          <div class="amt2">2,000<small>บาทต่อปี</small></div>
+          <h3>ชดเชยค่ารักษาพยาบาล</h3>
+          <ul>
+            <li>ใช้ได้ทั้งผู้ป่วยในและผู้ป่วยนอก ที่สถานพยาบาลของรัฐ เอกชน หรือคลินิก เบิกได้ไม่จำกัดจำนวนครั้ง</li>
+            <li>ต้นเงินกู้ไม่ผิดสัญญา ไม่มีดอกเบี้ยค้างชำระ ณ วันสิ้นปีทางบัญชี</li>
+            <li>ต้องเข้าร่วมประชุมกลุ่มครั้งก่อนเข้ารับการรักษา</li>
+            <li>ไม่รวมการตรวจสุขภาพและศัลยกรรมความงาม</li>
+            <li>หลักฐาน: ใบเสร็จรับเงินฉบับจริง และสมุดคู่บัญชีเงินกู้</li>
+          </ul>
+        </div>
+        <div class="ben">
+          <div class="amt2">5,000<small>บาทต่อราย</small></div>
+          <h3>สงเคราะห์ศพสมาชิกและคู่สมรส</h3>
+          <ul>
+            <li>ยื่นขอรับภายใน 30 วันหลังจากวันถึงแก่กรรม พ้นกำหนดถือว่าสละสิทธิ์</li>
+            <li>หลักฐาน: สำเนาใบมรณบัตร หลักฐานที่แสดงว่าผู้ถึงแก่กรรมเป็นสมาชิกหรือคู่สมรส และสำเนาบัตรประชาชนกับทะเบียนบ้านของผู้ขอรับ</li>
+          </ul>
+        </div>
+        <p class="more">นอกจากนี้ยังสนับสนุนทุนการศึกษา ศิลปวัฒนธรรม การกีฬาโรงเรียน และกลุ่มสมาชิก รวมถึงช่วยเหลือครอบครัวสมาชิกที่ประสบอุบัติเหตุและสาธารณภัย</p>
+      </div>
+      <aside class="fun" id="funeral">
+        <h3>สมาคมฌาปนกิจสงเคราะห์การเกษตรหาดใหญ่</h3>
+        <p>สงเคราะห์ซึ่งกันและกันในการจัดการศพ และช่วยเหลือครอบครัวของสมาชิกที่ถึงแก่กรรม โดยไม่แสวงหากำไร</p>
+        <h4>ผู้สมัคร</h4>
+        <ul>
+          <li>สมาชิกหรือเจ้าหน้าที่ของสหกรณ์ เจ้าหน้าที่สมาคม หรือคู่สมรส</li>
+          <li>บรรลุนิติภาวะ อายุไม่เกิน 50 ปี สุขภาพแข็งแรงในวันสมัคร</li>
+          <li>ไม่เป็นโรคติดต่อร้ายแรงหรือโรคเรื้อรังที่รักษาไม่หาย</li>
+        </ul>
+        <h4>ค่าใช้จ่าย</h4>
+        <dl>
+          <div><dt>ค่าสมัคร</dt><dd>100 บาท</dd></div>
+          <div><dt>ค่าบำรุงรายปี</dt><dd>20 บาท</dd></div>
+          <div><dt>เงินสงเคราะห์ล่วงหน้า</dt><dd>500 บาท</dd></div>
+          <div><dt>เงินสงเคราะห์เมื่อมีสมาชิกถึงแก่กรรม</dt><dd>รายละ 20 บาท</dd></div>
+        </dl>
+        <h4>หลักฐานการสมัคร</h4>
+        <p style="font-size:.875rem;color:var(--ink-2)">สำเนาบัตรประชาชน ทะเบียนบ้าน และหนังสือจดทะเบียนสมรส</p>
+        <h4>ชำระเงินสงเคราะห์</h4>
+        <dl>
+          <div><dt>เงินสด</dt><dd>สำนักงานของสมาคม</dd></div>
+          <div><dt>ธนาคารกรุงเทพ</dt><dd>สาขาตลาดพงศ์เจริญ หาดใหญ่</dd></div>
+          <div><dt>ชื่อบัญชี</dt><dd>สมาคมฌาปนกิจสงเคราะห์การเกษตรหาดใหญ่</dd></div>
+          <div><dt>เลขที่บัญชี</dt><dd class="num">764-0-16754-5</dd></div>
+          <div><dt>มือถือสมาคม</dt><dd class="num"><a href="tel:0626541138">062-6541138</a></dd></div>
+          <div><dt>เวลาทำการ</dt><dd>จันทร์–ศุกร์ 08.30–16.30 น.</dd></div>
+        </dl>
+      </aside>
+    </div>
   </div>
 </section>
 
@@ -934,11 +1081,13 @@ footer ul a:hover{color:var(--gold-l)}
             <li><svg class="ic"><use href="#i-check"/></svg><span>ทะเบียนสมรส ใบหย่า หรือใบมรณบัตร <b>(ถ้ามี)</b></span></li>
           </ul>
           <div class="fees">
-            <span class="cap">ค่าหุ้น ค่าธรรมเนียมแรกเข้า และเงินสัจจะ เตรียมมาเป็นเงินสด</span>
-            <span>๑ คน<b>1,300 บาท</b></span>
-            <span>๒ คน<b>1,950 บาท</b></span>
+            <span class="cap">เงินค่าสมัคร</span>
+            <span>ธรรมเนียมแรกเข้า<b>50</b></span>
+            <span>ค่าหุ้น<b>500</b></span>
+            <span>สัจจะออมทรัพย์<b>100</b></span>
+            <span>สมาคมฌาปนกิจ ต่อคน<b>620</b></span>
           </div>
-          <p class="chk-ft"><b>รับสมาชิกใหม่วันที่ ๑–๘ ของทุกเดือน</b> ผู้สมัครต้องมีอายุไม่เกิน ๕๐ ปี และไม่ประกอบอาชีพรับราชการ · สอบถามเพิ่มเติม โทร. 074-552248</p>
+          <p class="chk-ft"><b>รับสมาชิกใหม่วันที่ ๑–๘ ของทุกเดือน</b> ผู้สมัครต้องมีอายุไม่เกิน ๕๐ ปี และไม่ประกอบอาชีพรับราชการ · สอบถามเพิ่มเติม โทร. 074-552249</p>
         </div>
       </div>
 
@@ -1029,7 +1178,6 @@ footer ul a:hover{color:var(--gold-l)}
       </article>
 
       <article class="tile t-e">
-        <div class="shot"><img src="assets/farmer.jpg" alt="เวทีโครงการส่งเสริมและพัฒนาสถาบันเกษตรกร" width="760" height="507"></div>
         <div class="bd">
           <span class="kick">ความร่วมมือภาครัฐ</span>
           <h3>โครงการส่งเสริมและพัฒนาสถาบันเกษตรกร</h3>
@@ -1072,9 +1220,13 @@ footer ul a:hover{color:var(--gold-l)}
       <p>คณะกรรมการ ๑๕ คน มาจากการเลือกตั้งของสมาชิกในที่ประชุมใหญ่สามัญประจำปี ทำหน้าที่กำหนดนโยบายและกำกับการดำเนินงานของสหกรณ์</p>
     </div>
 
-    <details class="disc">
+    <div id="advisors"><figure class="advisor">
+      <img src="assets/advisor-lap.jpg" alt="นายลัภย์ หนูประดิษฐ์ ที่ปรึกษากิตติมศักดิ์" width="752" height="940" loading="lazy">
+      <figcaption><span class="role">ที่ปรึกษากิตติมศักดิ์</span><h3>นายลัภย์ หนูประดิษฐ์</h3></figcaption>
+    </figure></div>
+
+    <details class="disc" open>
       <summary>
-        <span class="stack" aria-hidden="true"><img src="assets/a01.jpg" alt="" width="320" height="320" loading="lazy"><img src="assets/a02.jpg" alt="" width="320" height="320" loading="lazy"><img src="assets/a03.jpg" alt="" width="320" height="320" loading="lazy"><img src="assets/a04.jpg" alt="" width="320" height="320" loading="lazy"><img src="assets/a05.jpg" alt="" width="320" height="320" loading="lazy"><img src="assets/a06.jpg" alt="" width="320" height="320" loading="lazy"><i>+๙</i></span>
         <span class="lbl">
           <b>รายนามคณะกรรมการ ๑๕ คน</b>
           <span>ประธาน · รองประธาน ๒ · เหรัญญิก · เลขานุการ · กรรมการ ๑๐</span>
@@ -1084,52 +1236,34 @@ footer ul a:hover{color:var(--gold-l)}
 
       <div class="disc-body">
         <div class="lead3">
-        <figure class="pcard chair">
-          <img src="assets/a01.jpg" alt="นายชูเชิด แก้วทิพย์ ประธานกรรมการ" width="320" height="320" loading="lazy">
-          <figcaption class="cap"><span class="role">ประธานกรรมการ</span><h3>นายชูเชิด แก้วทิพย์</h3></figcaption>
-        </figure>
-        <figure class="pcard">
-          <img src="assets/a02.jpg" alt="นายจารึก ผดุ้งกูล รองประธานกรรมการ ๑" width="320" height="320" loading="lazy">
-          <figcaption class="cap"><span class="role">รองประธานกรรมการ ๑</span><h3>นายจารึก ผดุ้งกูล</h3></figcaption>
-        </figure>
-        <figure class="pcard">
-          <img src="assets/a03.jpg" alt="นายเซี้ยน แดงนวล รองประธานกรรมการ ๒" width="320" height="320" loading="lazy">
-          <figcaption class="cap"><span class="role">รองประธานกรรมการ ๒</span><h3>นายเซี้ยน แดงนวล</h3></figcaption>
-        </figure>
+        <figure class="pcard noimg"><figcaption class="cap"><span class="role">ประธานกรรมการ</span><h3>นายชูเชิด แก้วทิพย์</h3></figcaption></figure>
+        <figure class="pcard noimg"><figcaption class="cap"><span class="role">รองประธานกรรมการ ๑</span><h3>นายจารึก ผดุ้งกูล</h3></figcaption></figure>
+        <figure class="pcard noimg"><figcaption class="cap"><span class="role">รองประธานกรรมการ ๒</span><h3>นายเซี้ยน แดงนวล</h3></figcaption></figure>
         </div>
         <div class="rest">
-        <figure class="pmini"><img src="assets/a04.jpg" alt="นายเจริญ สุขขวัญ เหรัญญิก" width="320" height="320" loading="lazy"><b>นายเจริญ สุขขวัญ</b><span>เหรัญญิก</span></figure>
-        <figure class="pmini"><img src="assets/a05.jpg" alt="นางปิยะลักษณ์ เพชรหยก เลขานุการ" width="320" height="320" loading="lazy"><b>นางปิยะลักษณ์ เพชรหยก</b><span>เลขานุการ</span></figure>
-        <figure class="pmini"><img src="assets/a06.jpg" alt="นายใจ สุวรรณการณ์ กรรมการ" width="320" height="320" loading="lazy"><b>นายใจ สุวรรณการณ์</b><span>กรรมการ</span></figure>
-        <figure class="pmini"><img src="assets/a07.jpg" alt="นางภิญโญ พานิช กรรมการ" width="320" height="320" loading="lazy"><b>นางภิญโญ พานิช</b><span>กรรมการ</span></figure>
-        <figure class="pmini"><img src="assets/a08.jpg" alt="นางสาวอาพร บุญวันนา กรรมการ" width="320" height="320" loading="lazy"><b>นางสาวอาพร บุญวันนา</b><span>กรรมการ</span></figure>
-        <figure class="pmini"><img src="assets/a09.jpg" alt="นางสาวขนิษฐา ดวงประดิษฐ์ กรรมการ" width="320" height="320" loading="lazy"><b>นางสาวขนิษฐา ดวงประดิษฐ์</b><span>กรรมการ</span></figure>
-        <figure class="pmini"><img src="assets/a10.jpg" alt="นายอภิชาติ รองสวัสดิ์ กรรมการ" width="320" height="320" loading="lazy"><b>นายอภิชาติ รองสวัสดิ์</b><span>กรรมการ</span></figure>
-        <figure class="pmini"><img src="assets/a11.jpg" alt="นางสาวสุภาพร วิริยะสมบัติ กรรมการ" width="320" height="320" loading="lazy"><b>นางสาวสุภาพร วิริยะสมบัติ</b><span>กรรมการ</span></figure>
-        <figure class="pmini"><img src="assets/a12.jpg" alt="นายสมมารถ นนท์สุวรรณ์ กรรมการ" width="320" height="320" loading="lazy"><b>นายสมมารถ นนท์สุวรรณ์</b><span>กรรมการ</span></figure>
-        <figure class="pmini"><img src="assets/a13.jpg" alt="นายศิริพงค์ คุณารักษ์ กรรมการ" width="320" height="320" loading="lazy"><b>นายศิริพงค์ คุณารักษ์</b><span>กรรมการ</span></figure>
-        <figure class="pmini"><img src="assets/a14.jpg" alt="นายพร ทองแจ่มแจ้ง กรรมการ" width="320" height="320" loading="lazy"><b>นายพร ทองแจ่มแจ้ง</b><span>กรรมการ</span></figure>
-        <figure class="pmini"><img src="assets/a15.jpg" alt="นางอรุณี รัตนะพันธ์ กรรมการ" width="320" height="320" loading="lazy"><b>นางอรุณี รัตนะพันธ์</b><span>กรรมการ</span></figure>
+        <figure class="pmini noimg"><b>นายเจริญ สุขขวัญ</b><span>เหรัญญิก</span></figure>
+        <figure class="pmini noimg"><b>นางปิยะลักษณ์ เพชรหยก</b><span>เลขานุการ</span></figure>
+        <figure class="pmini noimg"><b>นายใจ สุวรรณการณ์</b><span>กรรมการ</span></figure>
+        <figure class="pmini noimg"><b>นางภิญโญ พานิช</b><span>กรรมการ</span></figure>
+        <figure class="pmini noimg"><b>นางสาวอาพร บุญวันนา</b><span>กรรมการ</span></figure>
+        <figure class="pmini noimg"><b>นางสาวขนิษฐา ดวงประดิษฐ์</b><span>กรรมการ</span></figure>
+        <figure class="pmini noimg"><b>นายอภิชาติ รองสวัสดิ์</b><span>กรรมการ</span></figure>
+        <figure class="pmini noimg"><b>นางสาวสุภาพร วิริยะสมบัติ</b><span>กรรมการ</span></figure>
+        <figure class="pmini noimg"><b>นายสมมารถ นนท์สุวรรณ์</b><span>กรรมการ</span></figure>
+        <figure class="pmini noimg"><b>นายศิริพงค์ คุณารักษ์</b><span>กรรมการ</span></figure>
+        <figure class="pmini noimg"><b>นายพร ทองแจ่มแจ้ง</b><span>กรรมการ</span></figure>
+        <figure class="pmini noimg"><b>นางอรุณี รัตนะพันธ์</b><span>กรรมการ</span></figure>
         </div>
       </div>
     </details>
 
     <div class="gov">
-      <div><span class="step">ลำดับที่ ๑</span><h4>ที่ประชุมใหญ่สามัญประจำปี</h4><p>อำนาจสูงสุดของสหกรณ์ สมาชิกทุกคนมีสิทธิ์ออกเสียงหนึ่งเสียงเท่ากัน</p></div>
-      <div><span class="step">ลำดับที่ ๒</span><h4>คณะกรรมการดำเนินการ</h4><p>กำหนดนโยบายและกำกับการบริหารตามมติที่ประชุมใหญ่</p></div>
-      <div><span class="step">ลำดับที่ ๓</span><h4>ฝ่ายจัดการ</h4><p>ผู้จัดการและเจ้าหน้าที่ปฏิบัติงานประจำวันให้บริการสมาชิก</p></div>
-      <div><span class="step">ลำดับที่ ๔</span><h4>ผู้ตรวจสอบกิจการและผู้สอบบัญชี</h4><p>ตรวจสอบและรายงานผลต่อที่ประชุมใหญ่ทุกปีบัญชี</p></div>
+      <div><span class="step">ลำดับที่ ๑</span><h4>ที่ประชุมใหญ่โดยผู้แทนสมาชิก</h4><p>มีผู้ตรวจสอบบัญชีรับอนุญาตและผู้ตรวจสอบกิจการทำหน้าที่ตรวจสอบ</p></div>
+      <div><span class="step">ลำดับที่ ๒</span><h4>คณะกรรมการดำเนินการ</h4><p>มีที่ปรึกษากิตติมศักดิ์และที่ปรึกษาให้คำแนะนำ</p></div>
+      <div><span class="step">ลำดับที่ ๓</span><h4>คณะกรรมการชุดย่อย</h4><p>อำนวยการ เงินกู้ ศึกษาและประชาสัมพันธ์ และคณะอนุกรรมการอื่น ๆ</p></div>
+      <div><span class="step">ลำดับที่ ๔</span><h4>ผู้จัดการและฝ่ายงาน</h4><p>ฝ่ายบัญชี ฝ่ายการเงิน ฝ่ายสินเชื่อ ฝ่ายตลาด และฝ่ายธุรการ</p></div>
     </div>
   </div>
-</section>
-
-<!-- ══ PHOTO BAND ══ -->
-<section class="band bleed" aria-label="ภาพกิจกรรมกีฬาสหกรณ์สัมพันธ์">
-  <img src="assets/sports.jpg" alt="ขบวนพาเหรดกีฬาสหกรณ์สัมพันธ์ จังหวัดสงขลา" width="760" height="505">
-  <div class="ov"><div class="wrap">
-    <p>สหกรณ์ไม่ใช่แค่ที่ฝากเงิน แต่เป็นที่รวมของคนทั้งตำบล</p>
-    <span>กีฬาสหกรณ์สัมพันธ์ · เครือข่ายสหกรณ์จังหวัดสงขลา</span>
-  </div></div>
 </section>
 
 <!-- ══ APP ══ -->
@@ -1161,7 +1295,7 @@ footer ul a:hover{color:var(--gold-l)}
         </div>
         <div class="st">สถานะบัญชี : ปกติ</div>
       </div>
-      <span class="dm">ตัวเลขตัวอย่างเพื่อการแสดงผล</span>
+      <span class="dm">ภาพจำลองหน้าจอแอปพลิเคชัน</span>
     </div>
   </div>
 </section>
@@ -1173,12 +1307,21 @@ footer ul a:hover{color:var(--gold-l)}
       <span class="eyebrow">ติดต่อสหกรณ์</span>
       <p class="addr">๗๔๐ หมู่ที่ ๓ ถนนเพชรเกษม ตำบลควนลัง อำเภอหาดใหญ่ จังหวัดสงขลา ๙๐๑๑๐</p>
       <div class="clist">
-        <div><span class="k">โทรศัพท์</span><span class="v"><a class="num" href="tel:074552249">074-552249</a><small class="num">074-552250</small></span></div>
-        <div><span class="k">โทรสาร</span><span class="v num">074-552248<small class="num">074-552251</small></span></div>
+        <div><span class="k">โทรศัพท์</span><span class="v"><a class="num" href="tel:074552249">074-552249</a></span></div>
+        <div><span class="k">โทรสาร</span><span class="v num">074-552248</span></div>
         <div><span class="k">อีเมล</span><span class="v" style="font-size:.875rem"><a href="mailto:Hatyai.coop2512@gmail.com">Hatyai.coop2512@gmail.com</a></span></div>
         <div><span class="k">LINE Official</span><span class="v num">@433tpgya</span></div>
-        <div><span class="k">จันทร์ – ศุกร์</span><span class="v num">08.30 – 16.30 น.</span></div>
+        <div><span class="k">จันทร์ – ศุกร์</span><span class="v num">08.30 – 16.00 น.</span></div>
         <div><span class="k">เสาร์ – อาทิตย์</span><span class="v closed">ปิดทำการ รวมวันหยุดนักขัตฤกษ์</span></div>
+      </div>
+      <div class="queue">
+        <h3>มาถึงสำนักงานแล้ว กดบัตรคิวตามเรื่องที่ติดต่อ</h3>
+        <ul>
+          <li><i>ก</i><span><b>การเงิน</b> ฝาก ถอน เปิดบัญชี ชำระเงินกู้</span></li>
+          <li><i>ข</i><span><b>สินเชื่อ</b> กู้เงิน ไถ่ถอน จำนอง</span></li>
+          <li><i>ค</i><span><b>ตลาด</b> ซื้อสินค้า ชำระค่าสินค้า</span></li>
+          <li><i>ง</i><span><b>ฌาปนกิจ</b> ติดต่อเจ้าหน้าที่สมาคมฌาปนกิจฯ</span></li>
+        </ul>
       </div>
     </div>
 
@@ -1198,7 +1341,7 @@ footer ul a:hover{color:var(--gold-l)}
       <div class="partners" style="margin-top:.75rem">
         <a href="https://songkhla.web.cpd.go.th/" target="_blank" rel="noopener noreferrer"><h4><svg class="ic"><use href="#i-ext"/></svg>สำนักงานสหกรณ์จังหวัดสงขลา</h4><p>กำกับระดับจังหวัด</p></a>
         <a href="https://cpd.go.th/" target="_blank" rel="noopener noreferrer"><h4><svg class="ic"><use href="#i-ext"/></svg>กรมส่งเสริมสหกรณ์</h4><p>กระทรวงเกษตรและสหกรณ์</p></a>
-        <a href="https://www.cad.go.th/" target="_blank" rel="noopener noreferrer"><h4><svg class="ic"><use href="#i-ext"/></svg>กรมตรวจบัญชีสหกรณ์</h4><p>ผู้สอบบัญชีของสหกรณ์</p></a>
+        <a href="https://www.cad.go.th/" target="_blank" rel="noopener noreferrer"><h4><svg class="ic"><use href="#i-ext"/></svg>กรมตรวจบัญชีสหกรณ์</h4><p>มาตรฐานบัญชีสหกรณ์</p></a>
         <a href="https://www.clt.or.th/" target="_blank" rel="noopener noreferrer"><h4><svg class="ic"><use href="#i-ext"/></svg>สันนิบาตสหกรณ์ฯ</h4><p>ศูนย์กลางขบวนการสหกรณ์</p></a>
         <a href="https://www.dol.go.th/" target="_blank" rel="noopener noreferrer"><h4><svg class="ic"><use href="#i-ext"/></svg>กรมที่ดิน</h4><p>ตรวจสอบเอกสารสิทธิ์</p></a>
       </div>
@@ -1220,8 +1363,8 @@ footer ul a:hover{color:var(--gold-l)}
       <div>
         <h4>ที่ตั้งและเวลาทำการ</h4>
         <p style="margin-bottom:.9rem">740 หมู่ที่ 3 ถ.เพชรเกษม ต.ควนลัง อ.หาดใหญ่ จ.สงขลา 90110</p>
-        <div class="fline"><svg class="ic"><use href="#i-clock"/></svg><span>จันทร์–ศุกร์ 08.30–16.30 น.</span></div>
-        <div class="fline"><svg class="ic"><use href="#i-phone"/></svg><span class="num">074-552249 / 074-552250</span></div>
+        <div class="fline"><svg class="ic"><use href="#i-clock"/></svg><span>จันทร์–ศุกร์ 08.30–16.00 น.</span></div>
+        <div class="fline"><svg class="ic"><use href="#i-phone"/></svg><span class="num">074-552249</span></div>
         <div class="fline"><svg class="ic"><use href="#i-mail"/></svg><span style="font-size:.75rem">Hatyai.coop2512@gmail.com</span></div>
       </div>
       <div>
@@ -1230,6 +1373,7 @@ footer ul a:hover{color:var(--gold-l)}
           <li><a href="#about">เกี่ยวกับสหกรณ์</a></li>
           <li><a href="#rates">อัตราดอกเบี้ย</a></li>
           <li><a href="#services">บริการสหกรณ์</a></li>
+          <li><a href="#welfare">สวัสดิการสมาชิก</a></li>
           <li><a href="#forms">เอกสารและแบบฟอร์ม</a></li>
           <li><a href="#news">ข่าวสารและกิจกรรม</a></li>
           <li><a href="#board">คณะกรรมการ ชุดที่ ๕๘</a></li>
@@ -1255,10 +1399,11 @@ footer ul a:hover{color:var(--gold-l)}
         <a href="#top">แผนผังเว็บไซต์</a>
       </nav>
     </div>
-    <p class="credit">เว็บไซต์ตัวอย่างเพื่อการนำเสนอ · ข้อมูลอัตราดอกเบี้ย รายนามคณะกรรมการ ภาพกิจกรรม และข้อมูลติดต่อ อ้างอิงจากเว็บไซต์ของสหกรณ์</p>
+    <p class="credit">ข้อมูลจากสหกรณ์ ปรับปรุงธันวาคม ๒๕๖๙</p>
   </div>
 </footer>
 
+<script src="/cms.js?v=4"></script>
 <script>
 (function(){
   var fs=document.querySelectorAll('.fsize button');
@@ -1267,16 +1412,17 @@ footer ul a:hover{color:var(--gold-l)}
     fs.forEach(function(x){x.setAttribute('aria-pressed',String(x===b));});
   });});
 
-  var amt=document.getElementById('c-amt'),term=document.getElementById('c-term'),rate=document.getElementById('c-rate');
-  var oM=document.getElementById('r-m'),oI=document.getElementById('r-i'),oT=document.getElementById('r-t');
-  function f(n){return Math.round(n).toLocaleString('en-US');}
+  var plan=[[2083,510,2600,4],[3333,1019,4400,5],[4167,1529,5700,6],[4167,2038,6300,8],[4167,2548,6800,10],[4167,3058,7300,12],[4167,3567,7800,14],[4167,4077,8300,15],[5000,4586,9600,15],[5833,5096,11000,15],[5833,5605,11500,15],[6667,6115,12800,15],[7083,6625,13800,15],[7500,7134,14700,15],[8333,7644,16000,15]];
+  var amt=document.getElementById('c-amt');
+  function f(n){return n.toLocaleString('en-US');}
   function calc(){
-    var p=parseFloat(amt.value),n=parseInt(term.value,10),r=parseFloat(rate.value)/100/12;
-    if(!isFinite(p)||p<=0||!isFinite(n)||n<=0){oM.innerHTML='— <i>บาท</i>';oI.textContent='—';oT.textContent='—';return;}
-    var m=(p*r*Math.pow(1+r,n))/(Math.pow(1+r,n)-1),tot=m*n;
-    oM.innerHTML=f(m)+' <i>บาท</i>';oI.textContent=f(tot-p);oT.textContent=f(tot);
+    var v=plan[+amt.value];
+    document.getElementById('r-m').innerHTML=f(v[2])+' <i>บาท</i>';
+    document.getElementById('r-y').textContent=v[3]+' ปี';
+    document.getElementById('r-p').textContent=f(v[0]);
+    document.getElementById('r-i').textContent=f(v[1]);
   }
-  [amt,term,rate].forEach(function(e){e.addEventListener('input',calc);e.addEventListener('change',calc);});
+  amt.addEventListener('change',calc);
   calc();
 
   var links=Array.prototype.slice.call(document.querySelectorAll('#mainnav a'));
@@ -1291,18 +1437,6 @@ footer ul a:hover{color:var(--gold-l)}
     targets.forEach(function(t){io.observe(t);});
   }
 
-  var msgs=[
-    'เปิดรับคำขอกู้สามัญรอบใหม่ ประจำปีบัญชี ๒๕๖๘ ยื่นเอกสารได้ที่สำนักงานใหญ่ ควนลัง หาดใหญ่',
-    'เงินฝากออมทรัพย์พิเศษ อัตราดอกเบี้ย 2.50% ต่อปี ได้รับยกเว้นภาษี เปิดบัญชีได้ทุกวันทำการ',
-    'สมาชิกตรวจสอบยอดหุ้นและหนี้คงเหลือผ่านแอป icoop siam ได้ตลอด ๒๔ ชั่วโมง',
-    'ดาวน์โหลดใบสมัครสมาชิกและหนังสือรับรองเงินกู้ได้แล้วที่หัวข้อเอกสารและแบบฟอร์ม'
-  ],el=document.getElementById('tk'),i=0;
-  if(el && !window.matchMedia('(prefers-reduced-motion: reduce)').matches){
-    setInterval(function(){
-      el.style.opacity='0';
-      setTimeout(function(){i=(i+1)%msgs.length;el.textContent=msgs[i];el.style.opacity='.9';},320);
-    },6500);
-  }
 })();
 </script>
 </body></html>
